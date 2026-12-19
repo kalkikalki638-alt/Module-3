@@ -16,7 +16,12 @@ To write a Python program that accepts a string and removes the character at a s
 
 ## 💻 Program
 Add Code Here
-
+def remove(a):
+    for i in range(0,len(a)):
+        if(i!=n):
+            print(a[i],end='')
 ## Output
+<img width="915" height="257" alt="Screenshot 2026-12-19 181723" src="https://github.com/user-attachments/assets/a9ea0dfd-4f84-455a-af80-c72809a3b907" />
 
 ## Result
+program executed successfully.
